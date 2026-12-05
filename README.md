@@ -1,3 +1,5 @@
+> **Archived (December 2026).** This repo is no longer maintained and gets no updates. You can still fork it and build your own copy.
+
 Saydrop is an unofficial fork of GladiaFlow by Gladia. It is not affiliated with or endorsed by Gladia. It runs on the Gladia speech-to-text API.
 
 <div align="center">
